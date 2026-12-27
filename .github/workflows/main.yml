@@ -3,9 +3,6 @@ name: Build New-session EXE
 on:
   push:
     branches: [ main ]
-    paths:
-      - 'New-session.cpp'
-      - '.github/workflows/new-session.yml'
   workflow_dispatch:
 
 jobs:
